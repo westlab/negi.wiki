@@ -2,6 +2,15 @@
 Publication Date: 2012/9/4  
 Author: Shinichi Ishida  
 
+Discription:  
+* negi is Layer7 infomation extractor software at Linux gateways.  
+* negi can capture Linux ethX devices.
+* negi can read pcap files.
+
+REMARKS:
+* negi can eat over 2TB pcap files with 6GB memory usage.
+* negi can extract informations about 20Mbps/80Mbps speeds with ethX/pcap.
+
 Files  
  * [USAGE.md](blob/master/USAGE.md): First step guide for building/executing negi.
  * [LICENSE](blob/master/LICENSE): License agreement of negi.
