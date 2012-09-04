@@ -1,4 +1,3 @@
-# Software: negi (Negi Enables Global Intelligence)
 Publication Date: 2012/9/4
 
 Author: Shinichi Ishida
