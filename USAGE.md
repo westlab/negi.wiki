@@ -9,32 +9,32 @@ negiはLinux上で動作するレイヤ７情報検索・抽出ソフトウェ�
 3. libpcap 	0.8
 4. libboost::thread 	1.42
 
-Debian squeezeの場合、
-`#aptitude install g++ libboost-dev libpqxx-dev zlib1g-dev libpcap-dev libboost-all-dev postgresql`
+Debian squeezeの場合、  
+`#aptitude install g++ libboost-dev libpqxx-dev zlib1g-dev libpcap-dev libboost-all-dev postgresql`  
 で導入できます。
 
-PostgreSQLのユーザとデータベースを作成します。
-`$su - postgres`
-`$createuser -P YourDBUserName`
-`$createdatabase YourDBName`
+PostgreSQLのユーザとデータベースを作成します。  
+`$su - postgres`  
+`$createuser -P YourDBUserName`  
+`$createdatabase YourDBName`  
 
-テーブルデータを作成します。template/scripts/negi.sqlがひな型です。
+テーブルデータを作成します。template/scripts/negi.sqlがひな型です。  
 `$psql -UYourDbUserName YourDBName < template/scripts/negi.sql`
 
 
-コンパイルします。
-cd negi/
-`$make clean`
-`$make dep`
-`$make`
-negi実行バイナリができていればコンパイル成功です
+コンパイルします。  
+`cd negi/`  
+`$make clean`  
+`$make dep`  
+`$make`  
+negi実行バイナリができていればコンパイル成功です.
 
 * 検索・抽出条件の設定はpostgresqlのruleテーブルより行います。  
 * 実行方法はnegi [config_file]です。  
 * 設定ファイルの例はtemplate/configディレクトリ以下にあります。  
 pcap.confがpcapファイルの読み込み、eth1.confがethデバイスのリアルタイムキャプチャ用設定ファイルです。
 
-実行例
+実行例  
 $./negi template/config/pcap.conf
 
 postgresqlのsave_streamテーブル並びにsave_resultテーブルに検索・抽出データが保存されていれば実行成功です。
