@@ -35,7 +35,7 @@ negi実行バイナリができていればコンパイル成功です.
 pcap.confがpcapファイルの読み込み、eth1.confがethデバイスのリアルタイムキャプチャ用設定ファイルです。
 
 実行例  
-$./negi template/config/pcap.conf
+`$./negi template/config/pcap.conf`
 
 postgresqlのsave_streamテーブル並びにsave_resultテーブルに検索・抽出データが保存されていれば実行成功です。
 
