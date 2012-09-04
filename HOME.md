@@ -1,8 +1,14 @@
-## Software: negi (Negi Enables Global Intelligence)
+## Software: negi (Negi Enables Global Intelligence)  
+Publication Date: 2012/9/4  
+Author: Shinichi Ishida  
 
-Publication Date: 2012/9/4
+Files  
+ * [README.md](README.md): This file.
+ * <USAGE.md>: First step guide for building/executing negi.
+ * [README.md](README.md)LICENSE: License agreement of negi.
+ * AUTHORS: Author list of negi.
+ * COPYING: GPL v2 original text.
 
-Author: Shinichi Ishida
 
 The negi software ("negi") is the copyrighted work of Shinichi Ishida (C) 2012 All Rights Reserved.
 
