@@ -3,11 +3,11 @@ Publication Date: 2012/9/4
 Author: Shinichi Ishida  
 
 Files  
- * [README.md](blob/master/README.md): This file.
  * [USAGE.md](blob/master/USAGE.md): First step guide for building/executing negi.
  * [LICENSE](blob/master/LICENSE): License agreement of negi.
  * [AUTHORS](blob/master/AUTHORS): Author list of negi.
  * [COPYING](blob/master/COPYING): GPL v2 original text.
+ * [README.md](blob/master/README.md): This file.
 
 
 The negi software ("negi") is the copyrighted work of Shinichi Ishida (C) 2012 All Rights Reserved.
