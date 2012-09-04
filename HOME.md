@@ -5,7 +5,7 @@ Author: Shinichi Ishida
 Files  
  * [README.md](README.md): This file.
  * <USAGE.md>: First step guide for building/executing negi.
- * [README.md](README.md)LICENSE: License agreement of negi.
+ * [LICENSE](blob/master/LICENSE): License agreement of negi.
  * AUTHORS: Author list of negi.
  * COPYING: GPL v2 original text.
 
