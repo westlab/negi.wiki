@@ -51,6 +51,7 @@ $ ./negi template/config/pcap.conf
 when you read data from eth
 $ ./negi eth0.conf 
 $ ./negi eth0.conf & > log.txt 
+```
 
 postgresqlのsave_streamテーブル並びにsave_resultテーブルに検索・抽出データが保存されていれば実行成功です。
 
