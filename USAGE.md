@@ -7,9 +7,17 @@ negiはLinux上で動作するレイヤ７情報検索・抽出ソフトウェ�
 3. libpcap 	0.8
 4. libboost::thread 	1.42
 
-### Debian squeezeの場合、  
-`#aptitude install g++ libboost-dev libpqxx-dev zlib1g-dev libpcap-dev libboost-all-dev postgresql`  
-で導入できます。
+### Debian squeezeの場合
+```
+$ aptitude install g++ libboost-dev libpqxx-dev zlib1g-dev libpcap-dev libboost-all-dev postgresql`  
+```
+
+### Ubuntu
+```
+$ apt install -y zlib1g-dev libtool autoconf automake make cmake gcc-4.8 g++-4.8 libgoogle-glog-dev libgtest-dev sqlite3 libpcap-dev libsqlite3-dev
+$ update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 90 
+```
+
 
 ### Install postgres SQL and create database 
 `$su - postgres`  
