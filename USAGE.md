@@ -1,6 +1,6 @@
 negiはLinux上で動作するレイヤ７情報検索・抽出ソフトウェアです。
 
-## how to install
+## Install Package
 * postgresql ver.8.2サーバ,g++ ver.4.4と以下のライブラリおよび開発パッケージが必要です。
 1. zlib 	1.2.3.4
 2. libpqxx 	2.6.9
@@ -19,14 +19,23 @@ $ update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 90
 ```
 
 
-### Install postgres SQL and create database 
-`$su - postgres`  
-`$createuser -P YourDBUserName`  
-`$createdatabase YourDBName`  
+## Install database
+### PostgresSQL 
+```
+$ su - postgres
+$ createuser -P YourDBUserName
+$ createdatabase YourDBName
+```
 
 テーブルデータを作成します。template/scripts/negi.sqlがひな型です。  
-`$psql -UYourDbUserName YourDBName < template/scripts/negi.sql`
+```
+$ psql -UYourDbUserName YourDBName < template/scripts/negi.sql
+```
 
+### SQlite
+```
+$ sqlite3 dbname.sqlite3 < ./template/script/sqlite.sql 
+```
 
 ## Compile
 
